@@ -42,6 +42,7 @@ repo sync -c -jN
 ``. build/envsetup.sh  ``
 
 ``lunch celadon-eng  `` -->> Tablet
+
 ``lunch cel_apl-eng  `` -->> IVI
 
 #### GRUB Enabled Build
