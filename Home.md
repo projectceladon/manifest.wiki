@@ -41,7 +41,8 @@ repo sync -c -jN
 ## Building the OS image
 ``. build/envsetup.sh  ``
 
-``lunch celadon-eng  ``
+``lunch celadon-eng  `` -->> Tablet
+``lunch cel_apl-eng  `` -->> IVI
 
 #### GRUB Enabled Build
 `make project_celadon-efi SPARSE_IMG=true -jN`
