@@ -2,7 +2,7 @@
 Core: KBL-NUC [NUC7i5BNH-IDD]
 
 ## Version
-AOSP   : android-8.1.0_r7
+AOSP   : android-9.0.0_r3
 Kernel : 4.14 LTS
 
 ## Environment Setup
