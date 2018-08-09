@@ -1,5 +1,6 @@
 ## Current platforms under development and validation are:   
 Core: KBL-NUC [NUC7i5BNH-IDD]
+Core: APL-NUC 
 
 ## Version
 AOSP   : android-9.0.0_r3
