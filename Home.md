@@ -38,7 +38,7 @@ https://source.android.com/source/initializing.html#setting-up-ccache
 repo init -u git@github.com:projectceladon/manifest.git  
 ### If you prefer using https:
 repo init -u https://github.com/projectceladon/manifest.git  
-
+<repo init -u https://github.com/projectceladon/manifest -b master -m default.xml>
 #### Sync Code
 repo sync -c -jN
 
