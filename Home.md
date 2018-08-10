@@ -3,7 +3,7 @@ Core:
 
 KBL-NUC [NUC7i5BNH-IDD]
 
-APL-NUC 
+APL-NUC [NUC6CAYH]
 
 ## Version
 AOSP   : android-9.0.0_r3
