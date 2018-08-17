@@ -1,6 +1,6 @@
 The commit message template for celadon should be in this format:
 
-Tracked-On: None (by default) or the Jira id (Eg: OAM-59147)
+Tracked-On: None (by default)
 
 Signed-off-by: user <user@example.com>
 
