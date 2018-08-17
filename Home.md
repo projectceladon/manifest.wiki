@@ -86,7 +86,7 @@ Alternative you can directly go into fastboot mode using -
 We can then easily burn any images using - `fastboot flash <partition> <image-file>`
 
 ## Contributions:
-https://github.com/android-ia/manifest/wiki/Contributions
+https://github.com/projectceladon/manifest/wiki/Contributions
 
 ## Bugs
 
