@@ -94,5 +94,9 @@ Please file any bugs here: https://01.org/jira/projects/AIA/issues/AIA-2?filter=
 Note that you need to register at 01.org for this:  https://01.org/user
 file it under the right component of interest Tools, Kernel, connectivity, Bootloader, CTS, Media, CI, Functional, Vulkan, Audio, Mesa, HWComposer
 
+
+## Dependancy
+sudo apt-get install efitools 
+
 ## irc (Freenode)
 projectceladon
