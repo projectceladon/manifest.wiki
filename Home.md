@@ -7,7 +7,7 @@ APL-NUC [NUC6CAYH]
 
 ## Version
 AOSP   : android-9.0.0_r3
-Kernel : 4.14 LTS
+Kernel : 4.19
 BIOS   : AYAPLCEL.86A.0047.2018.0108.1419
 
 
