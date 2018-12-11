@@ -101,6 +101,7 @@ file it under the right component of interest Tools, Kernel, connectivity, Bootl
 If you see the error --> FAILED: out/target/product/celadon/bootloader_policy-oemvars.txt 
      please run--> sudo apt-get install efitools 
 
+sudo apt-get install python-pip 
 Mako --> pip install mako
 
 ## irc (Freenode)
