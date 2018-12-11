@@ -102,6 +102,7 @@ If you see the error --> FAILED: out/target/product/celadon/bootloader_policy-oe
      please run--> sudo apt-get install efitools 
 
 sudo apt-get install python-pip 
+
 Mako --> pip install mako
 
 ## irc (Freenode)
