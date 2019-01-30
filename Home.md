@@ -2,7 +2,6 @@
 Core: 
 
 APL-NUC [NUC6CAYH]
-
 Commercial KBL-NUC [NUC7i5DNH]
 
 ## Version 
