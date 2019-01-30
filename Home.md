@@ -1,7 +1,7 @@
 ## Current platforms under development and validation are:   
 Core: 
 
-APL-NUC [NUC6CAYH]
+APL-NUC [NUC6CAYH]             
 Commercial KBL-NUC [NUC7i5DNH]
 
 ## Version 
