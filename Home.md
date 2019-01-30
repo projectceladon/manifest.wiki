@@ -5,8 +5,8 @@ KBL-NUC [NUC7i5BNH-IDD]
 
 APL-NUC [NUC6CAYH]
 
-## Version
-AOSP   : android-9.0.0_r3
+## Version 
+AOSP   : android-9.0.0_r18
 Kernel : 4.19       
 BIOS   : AYAPLCEL.86A.0047.2018.0108.1419
 
