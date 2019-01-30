@@ -5,7 +5,7 @@ APL-NUC [NUC6CAYH]
 Commercial KBL-NUC [NUC7i5DNH]
 
 ## Version 
-AOSP   : android-9.0.0_r18
+AOSP   : android-9.0.0_r18      
 Kernel : 4.19       
 APL_NUC BIOS   :          AYAPLCEL.86A.0059.2018.1226.1422      
 KBL_Commerical NUC BIOS : DNKBLi5v.86A.7051.2018.0731.2024
