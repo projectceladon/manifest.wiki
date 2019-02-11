@@ -13,7 +13,7 @@ KBL_Commerical NUC BIOS : DNKBLi5v.86A.7051.2018.0731.2024
 ## Notes 
 For APL_NUC bios AY0059.bio follow link below 
 https://downloadcenter.intel.com/download/28478/?product=95078           
-Only on one port near power button , Adb and fastboot works for APL_NUC
+Only on one blue color port near power button, Adb and fastboot works for APL_NUC
 
 For KBL_NUC 
 To Download KBL-Commercial-NUC official BIOS
