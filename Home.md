@@ -10,6 +10,19 @@ Kernel : 4.19
 APL_NUC BIOS   :          AYAPLCEL.86A.0059.2018.1226.1422      
 KBL_Commerical NUC BIOS : DNKBLi5v.86A.7051.2018.0731.2024
 
+## Notes 
+For APL_NUC bios AY0059.bio follow link below 
+https://downloadcenter.intel.com/download/28478/?product=95078 
+
+So Steps to follow BIOS update
+1.Reboot/Turn on the Device
+2.Press F7 to enter bios flash Update
+3.Select the drive which your 
+bios is copied 
+4.select the .bio file
+
+Only on one port near power button , Adb and fastboot works for APL_NUC
+
 ## Environment Setup
 
 Dont do this if you dont know what you are doing as you might even end up breaking your device.
