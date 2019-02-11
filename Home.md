@@ -14,13 +14,21 @@ KBL_Commerical NUC BIOS : DNKBLi5v.86A.7051.2018.0731.2024
 For APL_NUC bios AY0059.bio follow link below 
 https://downloadcenter.intel.com/download/28478/?product=95078 
 
-So Steps to follow BIOS update                      
+
+Only on one port near power button , Adb and fastboot works for APL_NUC
+
+For KBL_NUC 
+To Download KBL-Commercial-NUC official BIOS
+      i3 - https://downloadcenter.intel.com/download/28301/?product=147968
+      i5 - https://downloadcenter.intel.com/download/28302/?product=147970
+      i7 - https://downloadcenter.intel.com/download/28303/?product=130393
+
+### Steps to update BIOS                     
 1.Reboot/Turn on the Device                    
 2.Press F7 to enter bios flash Update               
 3.Select the drive which your bios is copied           
 4.select the .bio file             
 
-Only on one port near power button , Adb and fastboot works for APL_NUC
 
 ## Environment Setup
 
