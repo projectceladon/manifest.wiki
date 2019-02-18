@@ -125,6 +125,6 @@ Mako --> pip install mako
 ## irc (Freenode)
 projectceladon
 
-##Important Note
+## Important Note
   Since the treble is turn on by default. But the GRUB does not support early mount and also does not support treble.
   hence GRUB build is not supported for now , we will update details shortly
