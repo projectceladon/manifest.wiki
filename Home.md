@@ -68,6 +68,8 @@ repo sync -c -jN
 
 ``lunch cel_apl-eng  `` -->> IVI
 
+``lunch clk-eng  `` -->> Tablet / CLK target
+
 #### GRUB Enabled Build
 `make project_celadon-efi SPARSE_IMG=true -jN`
 
