@@ -66,7 +66,9 @@ repo sync -c -jN
 
 ``lunch celadon-eng  `` -->> Tablet
 
-``lunch cel_apl-eng  `` -->> IVI
+``lunch cel_apl-eng  `` -->> APL IVI
+
+``lunch cel_kbl-eng  `` -->> KBL IVI 
 
 ``lunch clk-eng  `` -->> Tablet / CLK target
 
