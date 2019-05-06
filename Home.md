@@ -64,11 +64,11 @@ repo sync -c -jN
 ## Building the OS image
 ``. build/envsetup.sh  ``
 
-``lunch celadon-eng  `` -->> Tablet
+``lunch celadon-eng  `` -->> Tablet   { KBL-NUC [NUC7i5DNH] }
 
-``lunch cel_apl-eng  `` -->> APL IVI
+``lunch cel_apl-eng  `` -->> APL IVI  { APL-NUC [NUC6CAYH] }
 
-``lunch cel_kbl-eng  `` -->> KBL IVI 
+``lunch cel_kbl-eng  `` -->> KBL IVI  { KBL-NUC [NUC7i5DNH] }
 
 ``lunch clk-eng  `` -->> Tablet / CLK target
 
